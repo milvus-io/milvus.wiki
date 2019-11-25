@@ -17,7 +17,7 @@
 
 ## Why do I fail to compile Milvus from source?
 
-Although the reasons may vary, the most possible cause could be environmental issues, such as incompatible versions, missing dependencies, etc. Refer to https://github.com/milvus-io/milvus/blob/*\<branch\>*/install.md for more information.
+Although the reasons may vary, the most possible cause could be environmental issues, such as incompatible versions, missing dependencies, etc. Refer to https:\//github.com/milvus-io/milvus/blob/*<branch\>*/install.md for more information.
 
 It is recommended that you use the docker images with the Milvus compilation environment. Refer to [Operational FAQ](https://milvus.io/docs/en/faq/operational_faq/) to learn how to compile Milvus with the docker images.
 
