@@ -51,7 +51,7 @@ If your parameter settings look correct, check whether other running application
 
 ## Why is my Milvus constantly having low accuracy?
 
-Check the value of the `nprobe` parameter when you search vectors in a table. The greater the value, the more precise the result, yet the slower the search speed. Refer to [https://milvus.io/docs/en/userguide/milvus_operation](https://milvus.io/docs/en/userguide/milvus_operation) for more information.
+Check the value of the `nprobe` parameter in the functions when you use an SDK to search vectors in a table. The greater the value, the more precise the result, yet the slower the search speed. Refer to [https://milvus.io/docs/en/userguide/milvus_operation](https://milvus.io/docs/en/userguide/milvus_operation) for more information.
 
 ## Why are my new configurations not working?
 
