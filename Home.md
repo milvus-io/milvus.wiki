@@ -29,7 +29,7 @@ Milvus also supports data sharding, data persistence, streaming data ingestion, 
 
 Milvus adopts a shared-storage architecture featuring storage and computing disaggregation and horizontal scalability for its computing nodes. Following the principle of data plane and control plane disaggregation, Milvus comprises four layers: access layer, coordinator service, worker node, and storage. These layers are mutually independent when it comes to scaling or disaster recovery.
 
-
+![architecture](https://github.com/milvus-io/milvus-docs/blob/v2.0.0/assets/architecture_02.jpg)
 
 For more details about Milvus' architecture, see [Computing/Storage Disaggregation]() and [Main Components]().
 
