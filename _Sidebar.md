@@ -6,3 +6,5 @@
 
 [Getting started](https://github.com/milvus-io/milvus/wiki/Getting-started)
 
+[Searching with IVF indx](https://github.com/milvus-io/milvus/wiki/Searching-with-IVF-index)
+
