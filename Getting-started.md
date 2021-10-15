@@ -49,6 +49,7 @@ Before inserting data into Milvus, you need to create a collection in Milvus and
 - entity: An entity consists of a group of fields that represent real world objects. Each entity in Milvus is represented by a unique row ID.
 > You can customize row IDs. If you do not configure manually, Milvus automatically assigns row IDs to entities. If you choose to configure your own customized row IDs, note that Milvus does not support row ID de-duplication for now. Therefore, there can be duplicate row IDs in the same collection.
 - filed: Fields are the units that make up entities. Fields can be structured data (e.g., numbers, strings) or vectors.
+
 **In Python**
 ```
 collection_name = "hello_milvus"
@@ -59,14 +60,6 @@ default_fields = [
 default_schema = CollectionSchema(fields=default_fields, description="test collection")
 print(f"\nCreate collection...")
 collection = Collection(name= collection_name, schema=default_schema)
-print(f"\nInsert data")
-mr = collection.insert([xb])
-# flush data
-pymilvus.utility.flush([collection_name])
-# show the number of the entities that insert into Milvus
-print(collection.num_entities)
-# view the id that Milvus auto genarate
-print(mr.primary_keys)
 ```
 **In node**
 ```
@@ -95,12 +88,77 @@ const params = {
 
 await milvusClient.collectionManager.createCollection(params);
 
+```
+
+# Inserting vectors
+After creating a collection in Milvus, we need to insert data into the collection.
+
+**In Python**
+```
+print(f"\nInsert data")
+mr = collection.insert([xb])
+# show the number of the entities that insert into Milvus
+print(collection.num_entities)
+# view the id that Milvus auto genarate
+print(mr.primary_keys)
+```
+**In node**
+```
 await milvusClient.dataManager.insert({{
   collection_name: collection_name,
   fields_data: entities,
 });
-
+# flush data to disk.
 await milvusClient.dataManager.flush({ collection_names: [collection_name] });
 ```
 
-# Inserting vectors
+# Loading
+Before searching, you need to load the data from disk to memory.
+
+**In Python**
+```
+collection.load()
+```
+
+**In node**
+```
+await milvusClient.collectionManager.loadCollection({
+  collection_name: collection_name,
+});
+```
+
+# Searching
+The basic search operation that can be performed on a collection is the k-nearest-neighbor search, ie. for each query vector, find its k nearest neighbors in the database.
+
+The result object can be used as a 2-D array. results[i] (0 <= i < len(results)) represents topk results of i-th query vector, and results[i][j] (0 <= j < len( results[i] )) represents j-th result of i-th query vector. 
+
+**In Python**
+```
+top_k = 5
+search_params = {"metric_type": "L2"}
+
+results = collection.search(xq,anns_field="vector", param=search_params, limit=top_k)
+
+print("id: {}, distance: {}".format(results[0].ids, results[0].distances))
+```
+**In node**
+```
+const top_k = 5;
+const searchParams = {
+  anns_field: "vector",
+  topk: top_k,
+  metric_type: "L2",
+  params: JSON.stringify({ nprobe: 10 }),
+};
+
+
+await milvusClient.dataManager.search({
+  collection_name: COLLECTION_NAME,
+  // partition_names: [],
+  expr: "",
+  vectors: [[1, 2, 3, 4, 5, 6, 7, 8]],
+  search_params: searchParams,
+  vector_type: 100, // Float vector -> 100
+});
+```
+
