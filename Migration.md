@@ -169,10 +169,12 @@ insert_milvus.insert_data(vectors, self.dest_collection_name, self.collection_pa
 
 ## Milvus 1.x to 2.0
 
-You can use [MilvusDM]() for Milvus version migration.
+You can use [MilvusDM]() for Milvus version migration from 1.x to 2.0.
 > Note:
 >
 > MilvusDM does not support migrating data from Milvus 2.0 standalone to Milvus 2.0 cluster.
+> 
+> To upgrade Milvus 2.0 (eg. from 2.0-rc4 to 2.0-rc5), refer to [Upgrade Milvus using Helm Chart](https://github.com/milvus-io/milvus/wiki/Upgrade)
 
 **1. Download M2M.yaml:**
 ```
