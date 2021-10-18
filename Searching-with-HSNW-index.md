@@ -10,15 +10,19 @@ it can quickly approach the target position.
 In order to improve performance, HNSW limits the maximum degree of nodes on each layer of the graph to `M`.
 In addition, you can use `efConstruction` (when building index) or `ef` (when searching targets) to specify a search range.
 
-- building parameters:
+- Index building parameters
 
-  **M**: Maximum degree of the node.
+  | Parameter        | Description                | Range    |
+  | ---------------- | -------------------------- | -------- |
+  | `M`              | Maximum degree of the node | [4, 64]  |
+  | `efConstruction` | Search scope               | [8, 512] |
 
-  **efConstruction**: Take the effect in stage of index construction.
 
-- search parameters:
+- Search parameters
 
-  **ef**: Take the effect in stage of search scope, should be larger than `top_k`.
+  | Parameter | Description  | Range            |
+  | --------- | ------------ | ---------------- |
+  | `ef`      | Search scope | [`top_k`, 32768] |
 
 ```python
 from pymilvus import connections, FieldSchema, CollectionSchema, DataType, Collection
