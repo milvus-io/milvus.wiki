@@ -16,6 +16,8 @@
 
 [Deploy Milvus with External Components]()
 
+[External storage](https://github.com/milvus-io/milvus/wiki/External-storage)
+
 [Migration](https://github.com/milvus-io/milvus/wiki/Migration)
 
 [Upgrade Milvus with Helm Chart](https://github.com/milvus-io/milvus/wiki/Upgrade)
