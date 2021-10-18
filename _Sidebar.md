@@ -18,5 +18,5 @@
 
 [Migration](https://github.com/milvus-io/milvus/wiki/Migration)
 
-[Upgrade with Helm Chart]()
+[Upgrade Milvus with Helm Chart](https://github.com/milvus-io/milvus/wiki/Upgrade)
 
