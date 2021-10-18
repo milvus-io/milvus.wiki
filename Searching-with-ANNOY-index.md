@@ -48,7 +48,7 @@ collection.load()
                                      
 # search 
 top_k = 10
-results = collection.search(data=xq, anns_field="vector",params={
+results = collection.search(data=xq, anns_field="vector",param={
                 "search_k": -1    # int. {-1} U [top_k, n*n_trees], n represents vectors count.
               }, limit=top_k) # show results
               
