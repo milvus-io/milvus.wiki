@@ -54,7 +54,7 @@ collection.load()
 # search 
 top_k = 10
 results = collection.search(data=xq, anns_field="vector", param={
-                "ef": 64          # int. top_k~32768
+                "ef": 64          
               }, limit=top_k)# show results
               
 for result in results:
