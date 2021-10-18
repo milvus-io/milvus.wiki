@@ -10,3 +10,13 @@
 
 [Hybrid Search](https://github.com/milvus-io/milvus/wiki/Hybrid-Search)
 
+# Advanced Deployment
+
+[Configuration]()
+
+[Deploy Milvus with External Components]()
+
+[Migration]()
+
+[Upgrade]()
+
