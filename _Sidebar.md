@@ -8,3 +8,5 @@
 
 [Searching with IVF index](https://github.com/milvus-io/milvus/wiki/Searching-with-IVF-index)
 
+[Hybrid Search](https://github.com/milvus-io/milvus/wiki/Hybrid-Search)
+
