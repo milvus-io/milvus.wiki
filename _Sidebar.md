@@ -18,5 +18,5 @@
 
 [Migration]()
 
-[Upgrade]()
+[Upgrade with Helm Chart]()
 
