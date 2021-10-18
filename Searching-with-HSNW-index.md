@@ -24,6 +24,11 @@ In addition, you can use `efConstruction` (when building index) or `ef` (when se
   | --------- | ------------ | ---------------- |
   | `ef`      | Search scope | [`top_k`, 32768] |
 
+
+For example:
+
+**In python**
+
 ```python
 from pymilvus import connections, FieldSchema, CollectionSchema, DataType, Collection
 # create a collection
