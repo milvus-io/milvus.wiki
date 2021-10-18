@@ -19,6 +19,12 @@ When searching for vectors, ANNOY follows the tree structure to find subspaces c
   | ---------- | ------------------------------------------------------------ | ------------------------------- |
   | `search_k` | The number of nodes to search. -1 means 5% of the whole data. | {-1} ∪ [`top_k`, n × `n_trees`] |
 
+
+
+For example:
+
+**In python**
+
 ```python
 from pymilvus import connections, FieldSchema, CollectionSchema, DataType, Collection
 # create a collection
