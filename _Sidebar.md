@@ -16,7 +16,7 @@
 
 [Deploy Milvus with External Components]()
 
-[Migration]()
+[Migration](https://github.com/milvus-io/milvus/wiki/Migration)
 
 [Upgrade with Helm Chart]()
 
