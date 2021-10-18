@@ -18,7 +18,7 @@
 
 [Configuration](https://github.com/milvus-io/milvus/wiki/Milvus-configuration)
 
-[Deploy Milvus with External Components]()
+[Deploy Milvus with External Components](https://github.com/milvus-io/milvus/wiki/Deploy-Milvus-with-External-Components)
 
 [External storage](https://github.com/milvus-io/milvus/wiki/External-storage)
 
