@@ -253,14 +253,8 @@ pass
 
 Milvus cluster maintains many system variables that configure the operation. All configurations can be set manually before server startup. Each configuration has a default value, which can be used directly.
 
-<div class="alert note">
-All parameters take effect only after being configured at the startup of Milvus.
-</div>
+> All parameters take effect only after being configured at the startup of Milvus.
 
-
-
-
-If you are an entry-level user of a Milvus Cluster, you only need to change the following two configurations to primarily adapt Milvus to your test / development / production environment.
 
 ## Log Configurations
 
