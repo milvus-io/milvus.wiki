@@ -12,7 +12,7 @@
 
 # Advanced Deployment
 
-[Configuration]()
+[Configuration](https://github.com/milvus-io/milvus/wiki/Milvus-configuration)
 
 [Deploy Milvus with External Components]()
 
