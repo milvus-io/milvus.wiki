@@ -4,7 +4,7 @@ You can follow this guide to easily migrate data from/to Milvus with following o
 - [Milvus to HDF5](https://github.com/milvus-io/milvus/wiki/Migration#milvus-to-hdf5)
 - [HDF5 to Milvus](https://github.com/milvus-io/milvus/wiki/Migration#hdf5-to-milvus)
 - [Faiss to Milvus](https://github.com/milvus-io/milvus/wiki/Migration#faiss-to-milvus)
-- [Milvus 1.x to 2.0](https://github.com/milvus-io/milvus/wiki/Migration#milvus-1.x-to-2.0)
+- [Milvus 1.x to 2.0](https://github.com/milvus-io/milvus/wiki/Migration#milvus-1x-to-20)
 
 ## Milvus to HDF5
 
