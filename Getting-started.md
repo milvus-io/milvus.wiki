@@ -196,7 +196,7 @@ expr = "id in [2,4,6,8]"
 output_fields = ["id", "vector"]
 res = collection.query(expr, output_fields)
 # check the results
-sorted_res = sorted(res, key=lambda k: k['film_id'])
+sorted_res = sorted(res, key=lambda k: k['id'])
 print(sorted_res)
 ```
 
