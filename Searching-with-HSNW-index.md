@@ -36,7 +36,9 @@ collection_name = "milvus_HSNW"
 default_fields = [
     FieldSchema(name="id", dtype=DataType.INT64, is_primary=True, auto_id=True),
     FieldSchema(name="vector", dtype=DataType.FLOAT_VECTOR, dim=d)
-]default_schema = CollectionSchema(fields=default_fields, description="test collection")print(f"\nCreate collection...")collection = Collection(name= collection_name, schema=default_schema)
+]default_schema = CollectionSchema(fields=default_fields, description="test collection")
+print(f"\nCreate collection...")
+collection = Collection(name= collection_name, schema=default_schema)
 
 # insert data
 mr = collection.insert([xb])print(collection.num_entities)
