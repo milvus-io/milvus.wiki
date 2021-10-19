@@ -12,6 +12,8 @@
 
 [Searching with ANNOY index](https://github.com/milvus-io/milvus/wiki/Searching-with-ANNOY-index)
 
+[Similarity Metrics](https://github.com/milvus-io/milvus/wiki/Similarity-Metrics)
+
 [Hybrid Search](https://github.com/milvus-io/milvus/wiki/Hybrid-Search)
 
 # Advanced Deployment
