@@ -1,5 +1,21 @@
 For the following, we assume Milvus is installed. We provide code examples in  Python and Node. The code can be run by copy/pasting it，so that you can quickly experience using Milvus to achieve vector similarity retrieval.
 
+Before using Milvus, you need to some glossary about Milvus:
+
+- **collection**: A collection in Milvus is equivalent to a table in a relational database management system (RDBMS). In Milvus, collections are used to store and manage entities.
+
+- **partition**: A partition is a division of a collection. Milvus supports dividing collection data into multiple parts on physical storage. This process is called partitioning, and each partition can contain multiple segments.
+
+- **entity**: An entity consists of a group of fields that represent real world objects. Each entity in Milvus is represented by a unique row ID.
+
+- **Field**: Fields are the units that make up entities. Fields can be structured data (e.g., numbers, strings) or vectors.
+
+- **vector**: A vector represents the features of unstructured data. It is usually converted by an AI or ML model. A vector comes in the form of a numeric array of high dimensions. Each vector represents an object.
+
+> Each entity can only contain one vector in the current version of Milvus.
+
+
+
 # Getting some data
 To run insert and search in Milvus, we need two matrices:
 - `xb` for the database, that contains the vectors that must be inserted to Milvus collection, and that we are going to search in it. Its size is nb-by-d
