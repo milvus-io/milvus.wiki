@@ -2,8 +2,6 @@
 
 Milvus standalone maintains many system variables that configure the operation. All configurations can be set manually before server startup. Each configuration has a default value, which can be used directly.
 
-> All parameters take effect only after being configured at the startup of Milvus.
-
 ## Log Configurations
 
 This session configures the system log output. Using Milvus generates a collection of logs. By default, Milvus uses logs to record information at `debug` or even higher level for standard output (stdout) and standard error (stderr). You can set these configurations in [**milvus.yaml**](https://github.com/milvus-io/milvus/blob/master/configs/milvus.yaml) under **milvus/configs** directory.
@@ -246,8 +244,6 @@ This session configures the system behaviors of Milvus. You can set these config
 # Cluster System Configurations
 
 Milvus cluster maintains many system variables that configure the operation. All configurations can be set manually before server startup. Each configuration has a default value, which can be used directly.
-
-> All parameters take effect only after being configured at the startup of Milvus.
 
 
 ## Log Configurations
