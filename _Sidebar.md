@@ -28,3 +28,8 @@
 
 [Upgrade Milvus with Helm Chart](https://github.com/milvus-io/milvus/wiki/Upgrade)
 
+# Similarity Metrics
+
+[Binary embeddings]()
+
+[Binary embeddings]()
