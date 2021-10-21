@@ -28,6 +28,6 @@
 
 # Similarity Metrics
 
-[Binary embeddings]()
+[Float point embeddings]()
 
 [Binary embeddings]()
