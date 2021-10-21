@@ -240,12 +240,6 @@ This session configures the system behaviors of Milvus. You can set these config
 </tbody>
 </table>
 
-## Start a Milvus server 
-
-pass
-
-
-
 
 
 
@@ -594,10 +588,6 @@ This session configures the system behaviors of Milvus. You can set these config
 </table>
 
 </div>
-
-## Start Milvus cluster
-
-pass
 
 
 
