@@ -28,6 +28,6 @@
 
 # Similarity Metrics
 
-[Float point embeddings]()
+[Float point embeddings](https://github.com/milvus-io/milvus/wiki/Float-point-embeddings)
 
-[Binary embeddings]()
+[Binary embeddings](https://github.com/milvus-io/milvus/wiki/Binary-embeddings)
