@@ -20,6 +20,14 @@
 
 [Deploy Milvus with External Components](https://github.com/milvus-io/milvus/wiki/Deploy-Milvus-with-External-Components)
 
+[Deploy a Milvus Cluster on EC2](https://github.com/milvus-io/milvus/wiki/Deploy-a-Milvus-Cluster-on-EC2)
+
+[Deploy a Milvus Cluster on EKS](https://github.com/milvus-io/milvus/wiki/Deploy-a-Milvus-Cluster-on-EKS)
+
+[Deploy a Milvus Cluster on GCP](https://github.com/milvus-io/milvus/wiki/Deploy-a-Milvus-Cluster-on-GCP)
+
+[Deploy Milvus on Azure with AKS](https://github.com/milvus-io/milvus/wiki/Deploy-Milvus-on-Azure-with-AKS)
+
 [External storage](https://github.com/milvus-io/milvus/wiki/External-storage)
 
 [Migration](https://github.com/milvus-io/milvus/wiki/Migration)
