@@ -28,6 +28,8 @@
 
 [Scale Guide](https://github.com/milvus-io/milvus/wiki/Scale-a-Milvus-Cluster)
 
+[Monitoring and Alerting](https://github.com/milvus-io/milvus/wiki/Monitoring-and-Alerting)
+
 # Similarity Metrics
 
 [Float point embeddings](https://github.com/milvus-io/milvus/wiki/Float-point-embeddings)
