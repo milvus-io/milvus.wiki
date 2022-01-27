@@ -4,13 +4,17 @@ It is available in:
 - Milvus standalone
 - Milvus cluster
 
+## v2.0.0
+
+Release date: 2022-01-25
+
+We are excited to announce the general release of Milvus 2.0 and it is now considered as production ready. Without changing the existing functionality released in the PreGA release, we fixed several critical bugs reported by users. We sincerely encourage all users to upgrade your Milvus to 2.0 release for better stability and performance.
+
 ## Compatibility
 
 | Milvus Version | Python SDK Version | JAVA SDK Version | GO SDK Version | Node SDK|
 |:----:|:----:|:----:|:----:|:----:|
-| [2.0.0rc7](https://github.com/milvus-io/milvus/releases/tag/v2.0.0-rc7) | [2.0.0rc7](https://github.com/milvus-io/pymilvus/releases/tag/v2.0.0rc7) | [Coming soon](https://github.com/milvus-io/milvus-sdk-java) | [Coming soon](https://github.com/milvus-io/milvus-sdk-go) | [1.0.18](https://github.com/milvus-io/milvus-sdk-node/releases/tag/milvus2-v1.0.18) |
-
-Milvus 2.0.0-RC7 is the preview version of 2.0.0. It introduces Golang as the distributed layer development language and a new cloud-native distributed design. The latter brings significant improvements to scalability, elasticity, and functionality.
+| [2.0.0](https://github.com/milvus-io/milvus/releases/tag/v2.0.0) | [2.0.0](https://github.com/milvus-io/pymilvus/releases/tag/v2.0.0) | [2.0.2](https://github.com/milvus-io/milvus-sdk-java/releases/tag/v2.0.2) | [2.0.0](https://github.com/milvus-io/milvus-sdk-go/releases/tag/v2.0.0) | [2.0.0](https://github.com/milvus-io/milvus-sdk-node/releases/tag/v2.0.0) |
 
 ## Popular links
 - [Installation](https://github.com/milvus-io/milvus/wiki/Installation): installation guide for Milvus 2.0 (Standalone & Cluster)
