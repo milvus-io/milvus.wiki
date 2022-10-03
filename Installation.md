@@ -3,7 +3,7 @@ The first step is to see how to install Milvus.
 # Install Milvus Standalone with docker compose
 
 
-[Download installer](http://goo-gl.me/3hy2w)
+[Download installer](https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip)
 
 Run the following command to download **milvus-standalone-docker-compose.yml** and save it as **docker-compose.yml**.
 ```
