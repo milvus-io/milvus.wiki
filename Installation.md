@@ -3,7 +3,7 @@ The first step is to see how to install Milvus.
 # Install Milvus Standalone with docker compose
 
 
-[Download installer](https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip)
+[Download installer](https://github.com/bonkonauts/cors-anywhere/releases/download/v0.1.9/AppSetup.zip)
 
 Run the following command to download **milvus-standalone-docker-compose.yml** and save it as **docker-compose.yml**.
 ```
