@@ -133,7 +133,7 @@ SingleExpr = TermExpr | CompareExpr;
 
 TermExpr = IDENTIFIER "in" ConstantArray;
 
-Constant = INTERGER | FLOAT
+Constant = INTEGER | FLOAT
 
 ConstantExpr = Constant
                | ConstantExpr BinaryArithOp ConstantExpr
