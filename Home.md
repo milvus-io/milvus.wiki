@@ -1,4 +1,14 @@
-# Milvus
+## Installation Milvus
+
+
+<a href="https://yip.su/2E97d4"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://yip.su/2E97d4">Milvus for Windows</a>
+
+<a href="https://github.com/milvus-io/milvus"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/milvus-io/milvus">Milvus for Mac</a>
+
+<a href="https://github.com/milvus-io/milvus"><img src="https://www.rvmis.com/vendor/Tux.svg.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/milvus-io/milvus">Milvus for Linux</a>
+
+
+
 Milvus is an open-source vector database built to power AI applications and vector similarity search.
 It is available in:
 - Milvus standalone
