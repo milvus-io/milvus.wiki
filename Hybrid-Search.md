@@ -34,7 +34,7 @@ collection.num_entities
 # Load collection to memory
 collection.load()
 
-# Conduct a similariy search with an expression filtering ID column
+# Conduct a similarity search with an expression filtering ID column
 search_param = {
     "data": [[1.0, 1.0]],
     "anns_field": "films",
@@ -167,7 +167,7 @@ The following table lists the description of each symbol mentioned in the above 
 | (...)      | Grouping.       |
 | NIL   | Empty. The expression can be an empty string.        |
 | INTEGER      | Integers such as 1, 2, 3.       |
-| FLOAT   | Float nubmers such as 1.0, 2.0.        |
+| FLOAT   | Float numbers such as 1.0, 2.0.        |
 | CONST      | Integers or float numbers.       |
 | IDENTIFIER   | Identifier. In Milvus, the IDENTIFIER represents the field name.        |
 | LogicalOp      | A LogicalOp is a logical operator that supports combining more than one relational operation in one comparison. Returned value of a LogicalOp is either TRUE (1) or FALSE (0). There are two types of LogicalOps, including BinaryLogicalOps and UnaryLogicalOps.    |
