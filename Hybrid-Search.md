@@ -8,7 +8,7 @@ For example:
 
 **In Python**
 
-```
+```py
 import random
 from pymilvus import connections, Collection, FieldSchema, CollectionSchema, DataType
 
@@ -52,7 +52,7 @@ print(f"- Top1 hit id: {hits[0].id}, distance: {hits[0].distance}, score: {hits[
 
 **In Node.js**
 
-```
+```js
 import { MilvusClient } from "@zilliz/milvus2-sdk-node";
 const milvusClient = new MilvusClient("localhost:19530");
 
