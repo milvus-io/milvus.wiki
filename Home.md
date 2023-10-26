@@ -5,7 +5,7 @@
 
 <a href="https://github.com/milvus-io/milvus"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/milvus-io/milvus">Milvus for Mac</a>
 
-<a href="https://github.com/milvus-io/milvus"><img src="https://www.rvmis.com/vendor/Tux.svg.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/milvus-io/milvus">Milvus for Linux</a>
+<a href="https://github.com/milvus-io/milvus"><img src="https://upload.wikimedia.org/wikipedia/commons/a/af/Tux.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/milvus-io/milvus">Milvus for Linux</a>
 
 
 
